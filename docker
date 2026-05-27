@@ -1,0 +1,5 @@
+FROM ubuntu:20.04
+LABLE devops_engg="dipak"
+RUN apt update && apt install -y nginx
+CMD ["nginx","-g" "daemon off;"]
+EXPOSE 80
